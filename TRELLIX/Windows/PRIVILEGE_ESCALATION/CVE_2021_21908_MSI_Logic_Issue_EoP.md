@@ -45,7 +45,7 @@ Rule {
 			Include REGVAL_DATA -type EXPANDABLE_STRING {
                 -v "**MSI_EoP.dll"                
             }
-			Include	-access "CREATE ADD WRITE"		
+			Include	-access "CREATE WRITE"		
 		}
 	}
 }

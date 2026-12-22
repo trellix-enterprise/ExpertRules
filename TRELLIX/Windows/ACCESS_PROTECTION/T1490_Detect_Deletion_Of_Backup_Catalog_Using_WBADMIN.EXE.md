@@ -11,7 +11,6 @@ Process
 
 ## Rule TCL
 ```tcl
-The original rule: 
 
 Rule {
 	Target {
