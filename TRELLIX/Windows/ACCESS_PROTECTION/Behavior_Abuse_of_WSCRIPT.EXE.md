@@ -11,7 +11,6 @@ Processes
 
 ## Rule TCL
 ```tcl
-The original rule: 
 Rule {
        Process {
                  Include OBJECT_NAME { -v "wscript.exe"  }

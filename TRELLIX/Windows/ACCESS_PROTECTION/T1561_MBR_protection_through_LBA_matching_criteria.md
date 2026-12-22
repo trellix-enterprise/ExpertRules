@@ -18,7 +18,10 @@ Rule {
     Target {
         Match DISK {
            Include OBJECT_NAME { -v "**" }
-           Include LBA { -v 0 -v 512 }           
+           Include LBA {
+               -v 0
+               -v 512
+           }
            Include -access "WRITE"
         }
     }

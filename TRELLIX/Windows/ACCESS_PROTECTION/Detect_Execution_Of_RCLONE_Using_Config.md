@@ -11,7 +11,6 @@ Files
 
 ## Rule TCL
 ```tcl
-The original rule: 
 Rule {
 	Target {
 		Match FILE {
