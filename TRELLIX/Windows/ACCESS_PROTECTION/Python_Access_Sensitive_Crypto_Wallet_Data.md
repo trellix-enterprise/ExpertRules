@@ -28,6 +28,8 @@ Rule {
 						Include OBJECT_NAME { -v "**\\Daedalus Mainnet\\wallets**" }
 						Include OBJECT_NAME { -v "**\\Ledger Live**" }
 						Include OBJECT_NAME { -v "**\\Coinomi\\Coinomi\\wallets**" }
+						Include OBJECT_NAME { -v "**\\Nano\\wallets.ldb**" }
+						Include OBJECT_NAME { -v "**\\nault\\Local Storage\\leveldb**" }
 						Include -access "READ"
                 }
           
